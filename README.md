@@ -90,7 +90,7 @@ Achados Bots/
 
 O Achados Bots é vendido com **licença por computador ou servidor**, de acordo com a quantidade de grupos. A comissão das vendas é toda sua: os links saem com os seus códigos de afiliado.
 
-Para comprar ou tirar dúvidas: **[Email: Furtadoluizfilipp@gmail.com / WhatsApp: (91)99926-6522]**
+Para comprar ou tirar dúvidas: **Email: Furtadoluizfilipp@gmail.com / WhatsApp: (91)99926-6522**
 
 ---
 
